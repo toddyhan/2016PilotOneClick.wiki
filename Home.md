@@ -12,8 +12,10 @@
 ### PC端准备
 
 1. windows笔记本，安装java环境，检查是否安装OK
+![java](https://github.com/toddyhan/2016PilotOneClick/blob/master/java.png)
 
 2. windows笔记本，安装adb，[adb工具下载路径](http://g.pconline.com.cn/dl/pc/359035.html)，检查工具是否可用。
+![adb](https://github.com/toddyhan/2016PilotOneClick/blob/master/adb.png)
 
 3. 准备一个wlan网络，可以是自己家里的无线路由，也可以是手机热点。
    这个wlan网络的功能是，PC用adb命令，通过这个网络与车机通讯。
@@ -35,7 +37,7 @@
 1. 真正的破解步骤，执行很简单，就是执行工具脚步，带两个参数：车机的IP地址，和要安装的apk文件名称。
 
 2. 原理解读：浏览一下[OneClickInstall.sh](https://github.com/toddyhan/2016PilotOneClick/blob/master/OneClickInstall.sh)可以看出，这个工具首先是对车机进行root，获取root权限。成功之后，把车机上的Whitelist.xml文件取下来，然后把第二个参数apk文件的签名、包名等添加到Whitelist.xml，然后再上传回指定路径，对车机执行reboot，重启之后，执行install对应用进行安装。经多次验证，只要whitelist里面有你要安装的apk的签名、包名，都可以安装成功。如果没有、或者不正确，都会报INTERNAL_ERROR
-（截图）
+![error](https://github.com/toddyhan/2016PilotOneClick/blob/master/error.png)
 
 ### 特别说明
 
