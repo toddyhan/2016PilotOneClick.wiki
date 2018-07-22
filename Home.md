@@ -76,6 +76,10 @@
 .\adb.exe install yunyinyue.apk
 ```
 
+手工安装的截图：
+
+![manual](https://github.com/toddyhan/2016PilotOneClick/blob/master/manual.png)
+
 > 另外，Oneclick工具也支持在linux上执行，同样需要安装java，adb。我没有真实验证，不过，看脚步，本身就是linux的脚步，只是包了一层支持windows执行了而已。
 > 原理上，只要whitelist添加了相应的应用，车机就允许安装了。无论是通过工具的第二个参数传入的方式安装，还是usb安装。雅阁车机打开应用列表，可以看到usbinstall的选项。通过U盘插入usb也是可以安装的。
 
