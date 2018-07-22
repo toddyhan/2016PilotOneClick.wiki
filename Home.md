@@ -12,9 +12,11 @@
 ### PC端准备
 
 1. windows笔记本，安装java环境，检查是否安装OK
+
 ![java](https://github.com/toddyhan/2016PilotOneClick/blob/master/java.png)
 
 2. windows笔记本，安装adb，[adb工具下载路径](http://g.pconline.com.cn/dl/pc/359035.html)，检查工具是否可用。
+
 ![adb](https://github.com/toddyhan/2016PilotOneClick/blob/master/adb.png)
 
 3. 准备一个wlan网络，可以是自己家里的无线路由，也可以是手机热点。
